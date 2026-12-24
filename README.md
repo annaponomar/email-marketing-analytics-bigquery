@@ -19,7 +19,7 @@ Marketing and product teams often monitor account signups and email campaign eng
 The analysis uses the e-commerce BigQuery dataset, joining account, session, and email engagement tables (`account`, `account_session`, `session`, `session_params`, `email_sent`, `email_open`, and `email_visit`).
 
 <p align="center">
-  <img src="images/database_schema.png" width="760" alt="E-Commerce Database ER Diagram">
+  <img src="images/database_connections1_4dea495902.png.webp" width="760" alt="E-Commerce Database ER Diagram">
 </p>
 
 ## SQL Architecture & Methodology

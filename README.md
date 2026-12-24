@@ -34,7 +34,7 @@ The analysis uses the e-commerce BigQuery dataset, joining account, session, and
 - Country totals & ranks: `total_country_account_cnt`, `total_country_sent_cnt`, `rank_total_country_account_cnt`, `rank_total_country_sent_cnt`
 
 ## Looker Studio Dashboard
-Interactive dashboard presenting country-level totals (`account_cnt`, `total_country_sent_cnt`, `rank_total_country_account_cnt`, `rank_total_country_sent_cnt`) alongside daily `sent_msg` trends: **[View Dashboard on Looker Studio](https://lookerstudio.google.com/)**.
+ **[View Dashboard on Looker Studio](https://lookerstudio.google.com/)**.
 
 <p align="center">
   <img src="images/looker_dashboard.png" width="760" alt="Looker Studio Email Marketing Dashboard">
